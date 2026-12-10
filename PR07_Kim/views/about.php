@@ -1,0 +1,1 @@
+<?php $pageTitle='О проекте';require __DIR__.'/layout-top.php';?><h1>О проекте</h1><p>Router выбирает маршрут, Controller подготавливает данные, View отображает HTML.</p><?php require __DIR__.'/layout-bottom.php';?>

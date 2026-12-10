@@ -1,0 +1,1 @@
+</main><footer><div class="wrap">Практическая работа №7 · MVC без фреймворка</div></footer></body></html>

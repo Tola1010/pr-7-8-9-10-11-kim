@@ -1,0 +1,1 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><title>404</title></head><body><h1>404 — страница не найдена</h1><a href="/">На главную</a></body></html>

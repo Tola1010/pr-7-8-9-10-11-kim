@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../src/helpers.php';$pageTitle='404';require __DIR__.'/layout-top.php';?><section class="hero"><h1>404 — страница не найдена</h1><a class="button" href="/">На главную</a></section><?php require __DIR__.'/layout-bottom.php';?>
